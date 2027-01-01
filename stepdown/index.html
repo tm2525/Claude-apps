@@ -47,12 +47,12 @@ nav .w>div,.seg{display:flex;background:var(--soft);border-radius:12px;padding:3
 nav a{flex:1 1 auto;text-align:center;color:var(--mute);text-decoration:none;font-weight:650;font-size:12px;padding:10px 0;border-radius:9px;line-height:1.45}nav a[aria-current=page]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px #0002}
 </style>
 <header><div class="w">
-  <div class="hrow"><h1>Stepdown</h1><button id="sync">Opening</button></div>
+  <div class="hrow"><div class="hname"><h1>Stepdown</h1><a id="ghlink" href="https://tm2525.github.io/Claude-apps/stepdown/" target="_blank" rel="noopener">GitHub copy</a></div><button id="sync">Opening</button></div>
   <div class="big"><div class="num" id="occ">–</div><p id="occt">of 16 beds<br>loading</p></div>
   <div id="strip" aria-label="Beds at a glance"></div>
-  <p id="fore"></p><div id="sup"></div>
+  <p id="fore"></p><p id="ahead" hidden></p><div id="sup"></div>
 </div></header>
-<nav aria-label="Views"><div class="w"><div><a href="#beds">Beds</a><a href="#euro">EuroSCORE</a><a href="#log">Log</a><a href="#model">Model</a></div></div></nav>
+<nav aria-label="Views"><div class="w"><div><a href="#beds">Beds</a><a href="#plan">Plan</a><a href="#euro">EuroSCORE</a><a href="#log">Log</a><a href="#model">Model</a></div></div></nav>
 
 <style>
 main{padding-block:4px 80px}
@@ -80,6 +80,7 @@ main{padding-block:4px 80px}
 .tog [aria-pressed=true]{color:var(--on)}.tog [aria-pressed=true] small{color:inherit}
 [data-tog=norad][aria-pressed=true]{background:var(--nor);border-color:var(--nor)}[data-tog=filter][aria-pressed=true]{background:var(--fil);border-color:var(--fil)}[data-tog=trach][aria-pressed=true]{background:var(--tra);border-color:var(--tra)}
 .freeb{margin-top:10px;padding:13px 14px 14px;font-size:11px}.freeb h2{font-size:13px;margin:0}.freeb .g8{margin-top:10px}.freeb button{font-size:12px;border-width:1px;background:var(--soft);border-color:transparent}.g8{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:7px}.g8 button{padding:0;border-radius:11px}.g8 .tk{background:var(--soft)}
+.hname{display:flex;align-items:center;gap:12px}#ghlink{color:#b9b9c0;font-size:11px;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:3px;white-space:nowrap}#ahead{font-size:12px}#ahead a{display:inline-flex;align-items:center;gap:7px;min-height:36px;color:#fff;text-underline-offset:3px}#v-plan{max-width:720px;margin-inline:auto}#plan-days{margin:10px 0 12px;padding-block:4px}#plan-note{font-size:12px;padding-inline:4px}#plan-note p+p{margin-top:8px}.pday{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:2px 10px;width:100%;border:0;border-bottom:1.5px solid var(--line);border-radius:0;background:none;padding:12px 0;text-align:left;font-weight:400;align-items:start}.pday:last-child{border-bottom:0}.pday b{display:block;font-size:14px;line-height:1.3}.pday small{display:block;font-size:12px;line-height:1.4;color:var(--mute)}.pips{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:3px 6px;font-size:12px;margin-top:5px;font-variant-numeric:tabular-nums}.pips span{display:flex;align-items:center;gap:5px}.pb{display:grid;grid-template-columns:62px minmax(0,1fr) 46px;gap:10px;align-items:center;padding:5px 0;font-size:13px}.pb b{text-align:right;font-variant-numeric:tabular-nums}.pbar{background:var(--soft);border-radius:9px;height:10px;overflow:hidden}.pbar .dot{display:block;height:100%;border-radius:9px}
 .key{font-size:11px;margin:12px 2px 0;line-height:1.7}.key .dot{margin:0 5px 0 0}.key .dot:not(:first-child){margin-left:10px}
 </style>
 <main class="w">
@@ -101,6 +102,7 @@ main{padding-block:4px 80px}
 .stay .num{font-size:16.5px;padding-top:2px}.stay b{font-weight:700}.stay small{display:block;font-size:12px;color:var(--mute)}
 .tag{display:inline-block;font-size:11px;font-weight:650;border-radius:7px;padding:1px 7px;margin:3px 5px 0 0;background:var(--soft);color:var(--ink)}.tag.kn{color:var(--nor)}.tag.kf{color:var(--fil)}.tag.kt{color:var(--tra)}
 </style>
+<section id="v-plan" hidden><div class="card" id="plan-top"></div><div class="card" id="plan-days"></div><div class="mute" id="plan-note"></div></section>
 <section id="v-euro" class="euro" hidden><div class="card"></div><div class="foot"></div></section>
 <section id="v-log" hidden>
   <div class="two2"><div class="card" id="months"></div><div class="card" id="look"></div></div>
@@ -268,7 +270,22 @@ function predict(m,s,elapsed=0){ // total stay in hours, given already in for `e
   const sd=Math.sqrt(v),S0=elapsed>0?tS((Math.log(elapsed)-mu)/sd):1;
   const q=p=>Math.exp(mu+sd*tInv(S0*(1-p)));
   const stay=h=>h<=elapsed?1:Math.min(1,tS((Math.log(h)-mu)/sd)/S0); // P(total stay > h)
-  return{m:q(.5),lo:q(.1),hi:q(.9),stay};
+  return{m:q(.5),lo:q(.1),hi:q(.9),stay,q,mu,sd};
+}
+/* Beds ahead. Plays the coming days through `N` times: each patient leaves at a time drawn from their own forecast, each day brings a random number of cases,
+   a case with a bed stays for a time drawn from `mix`, and a case without one is cancelled and not rebooked. Fixed seed, so the same board always gives the same answer.
+   cur: for each patient in ICU, evenly spaced quantiles of the time they leave. days: {t: when beds are needed, lo, hi, done: cases already in}. mix: [{w,mu,sd}] of log hours. */
+function bedsAhead({beds,cur,days,mix},N=4000){
+  let a=20270101;const rnd=()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+  const Q=400,T=Array.from({length:Q},(_,i)=>tInv(1-(i+.5)/Q)),W=mix.reduce((t,x)=>t+x.w,0),out=days.map(()=>({free:Array(beds+1).fill(0),risk:0,lost:0}));
+  const draw=()=>{let u=rnd()*W,i=0;while(i<mix.length-1&&(u-=mix[i].w)>0)i++;return Math.exp(mix[i].mu+mix[i].sd*T[rnd()*Q|0])*HR};
+  for(let n=0;n<N;n++){
+    let L=cur.map(q=>q[rnd()*q.length|0]);
+    days.forEach((d,i)=>{L=L.filter(x=>x>d.t);const f=Math.max(0,beds-L.length),c=Math.max(0,d.lo+(rnd()*(d.hi-d.lo+1)|0)-(d.done||0)),go=Math.min(c,f),o=out[i];
+      o.free[f]++;if(c>f)o.risk++;o.lost+=c-go;for(let k=0;k<go;k++)L.push(d.t+draw())});
+  }
+  return out.map(o=>{const p=o.free.map(x=>x/N),at=k=>p.slice(k).reduce((t,x)=>t+x,0),qt=v=>{let t=0,i=0;for(;i<=beds;i++){t+=p[i];if(t>=v-1e-9)break}return Math.min(i,beds)};
+    return{risk:o.risk/N,lost:o.lost/N,bed:k=>k>beds?0:at(k),m:qt(.5),lo:qt(.1),hi:qt(.9)}});
 }
 </script>
 
@@ -313,8 +330,9 @@ const normCfg=c=>{c=c||{};let P=Array.isArray(c.procs)&&c.procs.length?c.procs:P
     P=P.map(p=>WAS[p.id]===p.name?{...p,name:nm(p.id)}:p);P=[...P,...PROCS.filter(d=>(!V2.includes(d.id)||d.id==='typeb'&&c.v!==2)&&!P.some(p=>p.id===d.id))];
     const at=p=>{const i=PROCS.findIndex(d=>d.id===p.id);return i<0?PROCS.length-1.5:i};P=[...P].sort((a,b)=>at(a)-at(b))}
   P=P.map(p=>({...p,dhca:p.dhca??ARREST[p.id]??0}));
-  return{surgeons:Array.isArray(c.surgeons)?c.surgeons:[],procs:P,gaps:{...GAPS,...c.gaps}}};
-function withCfg(c,o){c=normCfg(c);if(o.k==='gaps')return{...c,gaps:{...c.gaps,...o.item}};const L=c[o.k];return{...c,[o.k]:o.rm?L.filter(x=>x.id!==o.rm):L.some(x=>x.id===o.item.id)?L.map(x=>x.id===o.item.id?o.item:x):[...L,o.item]}}
+  return{surgeons:Array.isArray(c.surgeons)?c.surgeons:[],procs:P,gaps:{...GAPS,...c.gaps},plan:cPlan(c.plan)}};
+const cPlan=p=>{const w=(v,a,b,d)=>Number.isInteger(v)&&v>=a&&v<=b?v:d,hi=w(p?.hi,0,12,4),n={};for(const k in p?.n||{})if(/^\d{4}-\d\d-\d\d$/.test(k)&&w(p.n[k],0,12,null)!==null)n[k]=p.n[k];return{lo:Math.min(w(p?.lo,0,12,2),hi),hi,days:Array.isArray(p?.days)?[0,1,2,3,4,5,6].filter(d=>p.days.includes(d)):[0,1,2,3,4,5,6],beds:w(p?.beds,1,BEDS,BEDS),n}}; // cases a day, operating days, beds that can be used, and days with a known number of cases
+function withCfg(c,o){c=normCfg(c);if(o.k==='gaps'||o.k==='plan')return{...c,[o.k]:{...c[o.k],...o.item}};const L=c[o.k];return{...c,[o.k]:o.rm?L.filter(x=>x.id!==o.rm):L.some(x=>x.id===o.item.id)?L.map(x=>x.id===o.item.id?o.item:x):[...L,o.item]}}
 const sane=s=>s&&isNum(s.in)&&typeof s.ref==='string';
 function applyStay(m,o){if(o.del)m.delete(o.sid);else if(o.create||m.has(o.sid)){const b=m.get(o.sid),n={...b,...o.patch};if(b?.days&&o.patch.days){n.days={...b.days};for(const d in o.patch.days)n.days[d]={...b.days[d],...o.patch.days[d]}}m.set(o.sid,n)}}
 function view(){const m=new Map(server);let c=cfgDoc;for(const o of queue)if(!o.bad)o.t==='cfg'?c=withCfg(c,o):applyStay(m,o);
@@ -370,21 +388,52 @@ const list=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-
 const med=a=>{a=[...a].sort((x,y)=>x-y);const k=a.length>>1;return a.length%2?a[k]:(a[k-1]+a[k])/2};
 
 /* ---------- model upkeep ---------- */
-let M0,M1,own={},cv=null,fitAt=0;
-function refit(){const now=Date.now();M0=fit(stays,cfg,now);M1=fit(stays,cfg,now,{flags:true});own={};cv=null;fitAt=now}
+let M0,M1,own={},cv=null,fitAt=0,ahead=null;
+function refit(){const now=Date.now();M0=fit(stays,cfg,now);M1=fit(stays,cfg,now,{flags:true});own={};cv=null;ahead=null;fitAt=now}
 const mcsAt=(s,k)=>s[k+'At']||(ever(s,k)?'post':''); // put in during the ICU stay counts as post-op
 const flagged=s=>ever(s,'filter')||ever(s,'trach')||MCS.some(k=>!s[k+'At']&&ever(s,k));
 function modelFor(s,flags=flagged(s)){if(!s.id)return flags?M1:M0;return own[s.id+flags]??=fit(stays,cfg,Date.now(),{skip:x=>x.id===s.id,start:flags?M1:M0,flags})} // a patient's own stay never feeds their own forecast
 const gap=s=>Math.max(0,...[...holds(s),...flags(s)].map(k=>cfg.gaps[k]||0));
 const fc=s=>s.nc?null:predict(modelFor(s),s,Math.max(0,los(s))+gap(s));
-const pBy=(s,p,h)=>repat(s)?0:Math.max(waiting(s)?.5:0,p?1-p.stay(Math.max(0,los(s))+h):0),p24=(s,p)=>pBy(s,p,24),need=s=>((readyAt(s)||s.out||Date.now())-s.in)/HR,waiting=s=>!s.out&&!!readyAt(s),repat=s=>!s.out&&!waiting(s)&&!!runAt(s,'repat'),exitBtn=(s,now)=>repat(s)?`data-leave="icu" data-id="${esc(s.id)}">To local ICU${now}`:`data-ward="${esc(s.id)}">To ward${now}`,light=(s,p)=>(s.nc||repat(s))&&!waiting(s)?['na','no forecast']:chance(p24(s,p)),badge=s=>s.nc?'NC':ini(s.surgeon),chance=v=>v>=.5?['go','likely']:v>=.2?['may','possible']:['no','not likely'];
+const pBy=(s,p,h)=>repat(s)?0:Math.max(waiting(s)?1-.5**(h/24):0,p?1-p.stay(Math.max(0,los(s))+h):0),p24=(s,p)=>pBy(s,p,24),need=s=>((readyAt(s)||s.out||Date.now())-s.in)/HR,waiting=s=>!s.out&&!!readyAt(s),repat=s=>!s.out&&!waiting(s)&&!!runAt(s,'repat'),exitBtn=(s,now)=>repat(s)?`data-leave="icu" data-id="${esc(s.id)}">To local ICU${now}`:`data-ward="${esc(s.id)}">To ward${now}`,light=(s,p)=>(s.nc||repat(s))&&!waiting(s)?['na','no forecast']:chance(p24(s,p)),badge=s=>s.nc?'NC':ini(s.surgeon),chance=v=>v>=.5?['go','likely']:v>=.2?['may','possible']:['no','not likely'];
 const late=s=>!s.nc&&need(s)>(s.pred?.hi??predict(modelFor(s,false),s).hi);
 function crossCheck(){if(cv)return cv;const L=stays.filter(learned);if(L.length<20)return null;const now=Date.now(),miss=[];let hit=0;
   for(let k=0;k<10;k++){const T=L.filter((_,i)=>i%10===k),ids=new Set(T.map(s=>s.id)),m=fit(stays,cfg,now,{skip:s=>ids.has(s.id),start:M0});for(const s of T){const p=predict(m,s),h=need(s);miss.push(Math.abs(h-p.m));if(h>=p.lo&&h<=p.hi)hit++}}
   return cv={miss:med(miss),hit:hit/L.length,n:L.length}}
 
+if(PWA)$('ghlink').remove(); // the GitHub copy does not need a link to itself
+/* ---------- beds ahead ---------- */
+const NEED_AT=14,TYPICAL={cabg:50,avr:18,avrcabg:8,mvrep:8,mv:7,bentall:4,hemi:3,typea:2}; // beds needed by 2 pm; usual mix of cases until the unit's own builds up
+const wname=k=>{const d=new Date(k+'T12:00');return['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][d.getDay()]},pct=v=>v>0&&v<.01?'<1%':v<.9999&&v>.99?'>99%':Math.round(v*100)+'%',nth=k=>k+(['th','st','nd','rd'][k]||'th'),casesTxt=(a,b)=>a===b?`${a} case${a===1?'':'s'}`:`${a} to ${b} cases`,bedsTxt=n=>`${n} bed${n===1?'':'s'}`,rd=v=>Math.round(v*100)/100,risky=v=>rd(v)>=.5?['no','likely']:rd(v)>=.2?['may','possible']:['go','unlikely'],aboutBeds=n=>n?`About ${bedsTxt(n)} free`:'Probably no beds free';
+function plan(){const now=Date.now();if(ahead&&now-ahead.at<3e5&&ahead.day===today())return ahead;
+  const P=cfg.plan,A=active(),D=[],hr=new Date().getHours(),add=(k,o)=>{const w=new Date(k+'T12:00').getDay(),on=P.days.includes(w),x=P.n[k];D.push({k,t:Math.max(now,new Date(k+'T'+pad(NEED_AT)+':00').getTime()),lo:x??(on?P.lo:0),hi:x??(on?P.hi:0),set:x!=null,...o})};
+  if(hr<18)add(today(),{done:stays.filter(s=>!s.nc&&dkey(s.in)===today()).length}); // today's list, less the cases already in ICU
+  for(let i=1;i<=7;i++)add(dshift(today(),i));
+  const U=Array.from({length:200},(_,i)=>(i+.5)/200),cur=A.map(s=>{const p=fc(s),w=waiting(s);if(!w&&(!p||repat(s)))return[Infinity];const t=Math.max(0,los(s));return U.map(u=>now+HR*Math.max(0,Math.min(p?p.q(u)-t:Infinity,w?-24*Math.log2(1-u):Infinity)))});
+  const own=stays.filter(s=>!s.nc&&cfg.procs.some(p=>p.id===s.proc)).slice(-300),usual=Object.entries(TYPICAL).filter(([id])=>cfg.procs.some(p=>p.id===id)),tw=usual.reduce((t,x)=>t+x[1],0),z=(s,w)=>{const p=predict(M0,s);return{w,mu:p.mu,sd:p.sd}};
+  const mix=[...own.map(s=>z(s,1)),...usual.map(([id,w])=>z({proc:id},20*w/tw))];if(!mix.length)mix.push(z({proc:cfg.procs[0].id},1)); // the usual mix counts as 20 patients
+  const R=bedsAhead({beds:P.beds,cur,days:D,mix});D.forEach((d,i)=>Object.assign(d,R[i],{min:Math.max(0,d.lo-(d.done||0)),max:Math.max(0,d.hi-(d.done||0))}));
+  return ahead={at:now,day:today(),D,A,stuck:A.filter(s=>!waiting(s)&&(s.nc||repat(s))).length}}
+const worst=D=>D.find(d=>rd(d.risk)>=.5)||D.find(d=>rd(d.risk)>=.2),dayIs=d=>d.k===today()?'today':'on '+dname(d.k).replace(' ','\u00a0');
+const casesOf=d=>!d.max?(d.done?'No more cases':'No cases'):casesTxt(d.min,d.max)+(d.done?' still to come':'');
+function drawPlan(){const P=cfg.plan,{D,stuck,A}=plan(),w=worst(D),lost=D.reduce((t,d)=>t+d.lost,0),off=P.days.length;
+  $('plan-top').innerHTML=`<h2>${w?`A case ${w.risk>=.5?'is likely to':'may'} be cancelled ${dayIs(w)}`:'Enough beds are likely all week'}</h2><p class="mute">${lost<.05?'No cancellations expected':`About ${lost<10?lost.toFixed(1):Math.round(lost)} case${lost.toFixed(1)==='1.0'?'':'s'} cancelled for lack of an ICU bed, on average,`} up to ${dname(D[D.length-1].k)}.</p><div class="sd" style="font-size:12px"><p>${casesTxt(P.lo,P.hi)} a day, ${off===7?'every day':off?P.days.slice().sort((a,b)=>(a||7)-(b||7)).map(d=>WD[d]).join(', '):'no operating days'}. ${P.beds===BEDS?'All 16 beds usable':P.beds+' of 16 beds usable'}.</p><button data-k="ps" data-planset style="text-decoration:underline;text-underline-offset:3px;color:var(--ink)">Change</button></div>`;
+  $('plan-days').innerHTML=D.map(d=>{const c=risky(d.risk);return`<button class="pday" data-k="pl${d.k}" data-plan="${d.k}"><span class="pd"><b>${d.k===today()?'Today':WD[new Date(d.k+'T12:00').getDay()]}</b><small>${+d.k.slice(8)} ${MO[+d.k.slice(5,7)-1]}</small></span><span><b>${aboutBeds(d.m)}</b><small>${d.lo===d.hi?casesOf(d):`Likely ${d.lo} to ${d.hi}, ${d.max?'for '+casesOf(d):casesOf(d).toLowerCase()}`}</small></span><span class="odds">${d.max?`<span><i class="dot ${c[0]}"></i>${esc(pct(d.risk))}</span><small>cancellation</small>`:''}</span>${d.max?`<span class="pips">${Array.from({length:d.max},(_,i)=>{const v=d.bed(i+1);return`<span><i class="dot ${risky(1-v)[0]}"></i>${nth(i+1+(d.done||0))} ${esc(pct(v))}</span>`}).join('')}</span>`:''}</button>`}).join('');
+  $('plan-note').innerHTML=`<p>Percentages beside 1st, 2nd and so on are the chance of a bed for that case. Cancellation is the chance that at least one case that day has no bed.</p><p>${stuck?`${stuck} patient${stuck===1?'':'s'} with no forecast (non-cardiac or awaiting repat) ${stuck===1?'is':'are'} assumed to stay all week. `:''}Beds are counted at 2 pm. A cancelled case is not rebooked, and new non-cardiac admissions are not included. New cases stay as long as your recorded patients do, mixed with a usual list until you have more.</p><p>${A.length?'Every bed without a patient counts as free, so keep the board complete.':'No patients are on the board, so every bed counts as free.'} This is a guide for planning and has not been checked against real cancellations.</p>`}
+function planDay(k){const d=plan().D.find(x=>x.k===k);if(!d)return close();const P=cfg.plan,h=(d.t-Date.now())/HR,y=dlg.open&&sheet?.kind==='plan'&&sheet.day===k?dlg.scrollTop:0,x=P.n[k],def=P.days.includes(new Date(k+'T12:00').getDay())?casesTxt(P.lo,P.hi).replace(/ cases?/,''):'None';sheet={kind:'plan',day:k};
+  const L=active().map(s=>({s,v:pBy(s,fc(s),h)})).sort((a,b)=>b.v-a.v),out=L.reduce((t,x)=>t+x.v,0),N=Math.max(4,d.max);
+  show(`${k===today()?'Today':wname(k)} ${+k.slice(8)} ${MONTH[+k.slice(5,7)-1]}`,`<p style="font-size:15px;margin-bottom:14px"><b>${aboutBeds(d.m)}</b>${d.lo===d.hi?'':`, likely ${d.lo} to ${d.hi}`}. ${d.max?`<b>${esc(pct(d.risk))}</b> chance a case is cancelled for lack of a bed.`:casesOf(d)+'.'}</p>
+  <div class="f"><div class="l">Cases ${k===today()?'today, including any already in ICU':'that day'}</div><div class="chips">${[['',def],...[0,1,2,3,4,5,6].map(n=>[n,n])].map(([v,l])=>`<button type="button" data-pn="${v}" aria-pressed="${v===''?x==null:x===v}"${v===''?` aria-label="Usual, ${l}"`:''}>${v===''?'Usual: '+l:l}</button>`).join('')}</div></div>
+  <div class="f"><div class="l">Chance of a bed</div>${Array.from({length:N},(_,i)=>{const v=d.bed(i+1);return`<div class="pb"><span>${nth(i+1+(d.done||0))} case</span><span class="pbar"><i class="dot ${risky(1-v)[0]}" style="width:${Math.max(1,v*100).toFixed(1)}%"></i></span><b>${esc(pct(v))}</b></div>`}).join('')}</div>
+  <div class="f" style="margin-bottom:0"><div class="l">Chance of leaving ICU by then</div>${L.length?`<p class="mute" style="font-size:12px;margin-bottom:4px">About ${Math.round(out)} of the ${L.length} patient${L.length===1?'':'s'} in ICU now.</p>`+L.map(({s,v})=>`<div class="kv"><span>Bed ${s.bed}, ${esc(s.ref)} <span class="mute">${esc(opname(s))}</span></span><b>${(s.nc||repat(s))&&!waiting(s)?'<span class="mute">Assumed in</span>':esc(pct(v))}</b></div>`).join(''):'<p class="mute">No patients in ICU now.</p>'}</div>`);dlg.scrollTop=y}
+function planSet(){sheet=null;const P=cfg.plan,f=(i,l,v)=>`<div class="f"><label for="${i}">${l}</label><input id="${i}" inputmode="numeric" autocomplete="off" value="${v}"></div>`;
+  show('Cases and beds',`<div class="two">${f('p-lo','Fewest cases a day',P.lo)}${f('p-hi','Most cases a day',P.hi)}</div><div class="f"><div class="l">Operating days</div><div class="chips">${[1,2,3,4,5,6,0].map(d=>`<button type="button" data-pd="${d}" aria-pressed="${P.days.includes(d)}">${WD[d]}</button>`).join('')}</div></div>${f('p-beds','Beds you can use, of 16',P.beds)}<p class="mute" style="font-size:12px;margin-top:-10px">Enter fewer if beds are closed, short of staff, or kept for emergencies.</p><div class="err" id="p-err"></div>`,'<div class="foot"><span></span><button class="pri" data-planok>Save</button></div>')}
+function planOk(){const g=i=>{const v=$(i).value.trim();return/^\d{1,2}$/.test(v)?+v:-1},lo=g('p-lo'),hi=g('p-hi'),beds=g('p-beds'),bad=m=>{$('p-err').textContent=m};
+  if(lo<0||lo>12||hi<0||hi>12)return bad('Enter cases from 0 to 12.');if(lo>hi)return bad('Fewest cases cannot be more than most cases.');if(beds<1||beds>BEDS)return bad('Enter beds from 1 to 16.');
+  const days=[...dlg.querySelectorAll('[data-pd][aria-pressed=true]')].map(b=>+b.dataset.pd);close();commit({t:'cfg',k:'plan',item:{lo,hi,beds,days}})}
+
 /* ---------- drawing ---------- */
-function render(){const f=document.activeElement?.dataset?.k;drawSync();if(!M0)refit();drawHead();drawBoard();if(!$('v-log').hidden)drawLog();if(!$('v-model').hidden)drawModel();
+function render(){const f=document.activeElement?.dataset?.k;drawSync();if(!M0)refit();drawHead();drawBoard();if(!$('v-log').hidden)drawLog();if(!$('v-model').hidden)drawModel();if(!$('v-plan').hidden)drawPlan();
   if(f&&!$('dlg').open)document.querySelector(`[data-k="${CSS.escape(f)}"]`)?.focus({preventScroll:true})}
 const short4=r=>r.length<=4?r:/\s/.test(r.trim())&&!/\d/.test(r)?iniOf(r):r.slice(0,4); // patient initials, kept to what fits a bed
 function drawHead(){
@@ -395,6 +444,7 @@ function drawHead(){
     return`<button data-k="st${b}" data-go="${b}" class="${s?'on':''}" aria-label="Bed ${b}, ${s?`${esc(s.ref)}, ${s.nc?'non-cardiac':esc(surg(s.surgeon))}, ward in 24 hours ${c[1]}`:'free'}">${s?`<span class="bn">${b}<i class="dot ${c[0]}"></i></span><b>${esc(short4(s.ref))}</b><em>${esc(badge(s))||'&nbsp;'}</em>`:b}</button>`}).join('');
   const ex=h=>P.reduce((t,[s,p])=>t+pBy(s,p,h),0).toFixed(0),d=ex(24),e=ex(48);
   $('fore').textContent=a.length?(d==='0'?'No beds likely to free in 24 h':`About ${d} bed${d==='1'?'':'s'} likely to free in 24 h`)+(e==='0'?', or in 48 h':`, ${e} in 48 h`):'Tap a bed to admit the first patient.';
+  {const w=a.length&&worst(plan().D);$('ahead').hidden=!a.length;$('ahead').innerHTML=`<a href="#plan">${w?`<i class="dot ${risky(w.risk)[0]}"></i>${esc(pct(w.risk))} chance a case is cancelled ${dayIs(w)}`:'<i class="dot go"></i>Enough beds for surgery likely all week'}</a>`}
   const ncn=a.filter(s=>s.nc).length;$('sup').innerHTML=(ncn?`<span>${ncn} non-cardiac</span>`:'')+[['norad','kn','on CVS support'],['ecmo','kn','on ECMO'],['iabp','kn','on IABP'],['filter','kf','on RRT'],['trach','kt','with trachy']].map(([k,c,l])=>on(k)?`<span>${on(k)} ${l}</span>`:'').join('')+[['int','intubated'],['one','on 1:1 care'],['bedw','ready, no ward bed'],['repat','awaiting repat']].map(([k,l])=>{const n=a.filter(s=>flags(s).includes(k)).length;return n?`<span>${n} ${l}</span>`:''}).join('');
 }
 const togs=(s,w)=>{const t=(k,l,on,off)=>{const o=openIv(s,k);return`<button data-k="${k+esc(s.id)}" data-tog="${k}" data-id="${esc(s.id)}" aria-pressed="${!!o}" aria-label="${SUP[k]} ${o?on:off}">${l}<small>${o?on+' '+short((Date.now()-o.a)/HR):s[k]?.length?off:k==='trach'?'None':'Off'}</small></button>`};
@@ -449,7 +499,7 @@ function drawModel(){
   {const op=[...$('gaps').querySelectorAll('details')].filter(d=>d.open).map(d=>d.dataset.g);$('gaps').innerHTML=DG.map(([g,L])=>`<details data-g="${g}" ${op.includes(g)?'open':''}><summary>${g} (${L.length})</summary>${L.map(([k,l])=>`<button class="hb" data-k="gp${k}" data-gap="${k}"><b>${l}</b><span class="num">${cfg.gaps[k]} h</span><small>Tap to change</small></button>`).join('')}</details>`).join('')}
   $('surgs').innerHTML=cfg.surgeons.map(s=>{const i=M0.ix['s:'+s.id],m=M0.b[i],d=1.28*Math.sqrt(M0.V[i][i]);return`<button class="hb" data-k="su${esc(s.id)}" data-surg="${esc(s.id)}"><b>${esc(s.name)} (${esc(ini(s.id))})</b><span class="num">${times(Math.exp(m))}</span><small>${pl(cnt(x=>x.surgeon===s.id))}. Likely between ${times(Math.exp(m-d))} and ${times(Math.exp(m+d))}. Tap to edit or delete</small></button>`}).join('')||'<p class="mute">None yet. Add them here or while admitting a patient.</p>';
 }
-function update(){view();refit();render();if(!mine&&document.activeElement?.id==='oth-note')return;if(form&&$('c-proc')){if(!form.adding)chips();preview()}else if(sheet?.kind==='daily'&&dlg.open){get(sheet.id)?daily(sheet.id,sheet.day,sheet.round):close()}else if(sheet?.kind==='detail'&&dlg.open){const y=dlg.scrollTop,s=get(sheet.id);s&&!s.out?detail(sheet.id):close();dlg.scrollTop=y}}
+function update(){view();refit();render();if(!mine&&document.activeElement?.id==='oth-note')return;if(form&&$('c-proc')){if(!form.adding)chips();preview()}else if(sheet?.kind==='daily'&&dlg.open){get(sheet.id)?daily(sheet.id,sheet.day,sheet.round):close()}else if(sheet?.kind==='plan'&&dlg.open)planDay(sheet.day);else if(sheet?.kind==='detail'&&dlg.open){const y=dlg.scrollTop,s=get(sheet.id);s&&!s.out?detail(sheet.id):close();dlg.scrollTop=y}}
 
 /* ---------- messages ---------- */
 let tt;function toast(msg,undo,more){clearTimeout(tt);const t=$('toast'),dst=dlg.open?dlg:document.body;if(t.parentNode!==dst)dst.append(t);t.replaceChildren(Object.assign(document.createElement('span'),{textContent:msg}));
@@ -681,7 +731,7 @@ async function doExport(){const data=toCSV(),r=await saveFile(`stepdown-${toLoca
   try{await navigator.clipboard.writeText(data);toast('Downloads are not available here, so the CSV was copied instead.')}catch{toast('The export was not saved.')}}
 
 /* everything in one file. Nothing read from a file is trusted: cleanAll keeps only known fields of the right type and range */
-const allData=()=>JSON.stringify({app:'stepdown',v:1,at:Date.now(),cfg:{surgeons:cfg.surgeons,procs:cfg.procs,gaps:cfg.gaps},stays});
+const allData=()=>JSON.stringify({app:'stepdown',v:1,at:Date.now(),cfg:{surgeons:cfg.surgeons,procs:cfg.procs,gaps:cfg.gaps,plan:cfg.plan},stays});
 function exportAll(){if(!ready)return toast('The board is still loading.');const n=stays.length,a=active().length;if(!n&&!cfg.surgeons.length)return toast('There is nothing to export yet.');sheet=null;
   show('Export all data',`<p style="margin-bottom:10px"><b>${n} patient${n===1?'':'s'}</b>, ${a} in ICU now, and ${cfg.surgeons.length} surgeon${cfg.surgeons.length===1?'':'s'}.</p><p class="mute" style="margin-bottom:14px">Save the file, for example to Files on your phone. Then open the other copy of Stepdown, go to Log, tap Import all data and choose it. The file is not locked, so keep it somewhere private and delete it when you are done.</p><div class="acts"><button id="all-copy">Copy it instead</button></div><div class="f" id="all-box" style="margin-top:14px" hidden><label for="all-text">Select all of this and copy it</label><textarea id="all-text" readonly></textarea></div>`,'<div class="foot"><span></span><button class="pri" id="all-save">Save file</button></div>')}
 async function saveAll(){const r=await saveFile(`stepdown-all-${toLocal(Date.now()).slice(0,10)}.json`,allData(),'application/json');if(r){close();toast('File ready. Import it in the other copy.')}else if(r===false)toast('The file was not saved.');else{toast('Files cannot be saved here. Use Copy it instead.')}}
@@ -710,13 +760,15 @@ function checkAll(t){allIn=null;$('all-go').disabled=true;t=t.replace(/^\uFEFF/,
     if(old?.out&&!d.out){left++;continue}if(old)upd++;L.push({id:old?old.id:c.id,d,old})}
   const ids=new Set(L.map(x=>x.id)),taken=new Set(active().filter(s=>!ids.has(s.id)).map(s=>s.bed));let moved=0,full=0;
   for(const x of L.filter(x=>!x.d.out).sort((a,b)=>a.d.in-b.d.in)){if(!x.d.bed||taken.has(x.d.bed)){const f=ALL.find(b=>!taken.has(b)&&!L.some(y=>!y.d.out&&y!==x&&y.d.bed===b));if(f){x.d.bed=f;moved++}else{full++;x.d.bed??=1}}taken.add(x.d.bed)}
-  allIn={L,S:S.filter(x=>!sm[x.id]),P:P.filter(x=>!pm[x.id]),G};const a=L.filter(x=>!x.d.out).length,pl=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
+  const pn=j.cfg?.plan?cPlan(j.cfg.plan):null;
+  allIn={pn,L,S:S.filter(x=>!sm[x.id]),P:P.filter(x=>!pm[x.id]),G};const a=L.filter(x=>!x.d.out).length,pl=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
   say(`${pl(L.length,'patient')} ready, ${a} in ICU now.`+(isNum(j.at)?` Exported ${stamp(j.at)}.`:'')+(upd?` ${upd} already here will be updated from the file.`:'')+(left?` ${left} left ICU here since the export, so ${left===1?'stays as it is':'stay as they are'}.`:'')+(moved?` ${pl(moved,'patient')} will go to a free bed, because theirs is taken.`:'')+(full?` ${pl(full,'patient')} will share a bed number, because all 16 are taken.`:'')+(bad?` Skipping ${pl(bad,'damaged record')}.`:''));
   $('all-go').disabled=!L.length&&!S.length}
 function runAll(){const I=allIn;if(!I)return;if(fromBefore){fromBefore=false;disk.del('before')}allIn=null;const ops=[],undo=[],eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
   for(const x of I.S){const o=cfg.surgeons.find(y=>y.id===x.id);if(o&&eq(cSurg(o),x))continue;ops.push({t:'cfg',k:'surgeons',item:x});undo.push(o?{t:'cfg',k:'surgeons',item:o}:{t:'cfg',k:'surgeons',rm:x.id})}
   for(const x of I.P){const o=cfg.procs.find(y=>y.id===x.id);if(o&&eq(cProc(o),x))continue;ops.push({t:'cfg',k:'procs',item:{...o,...x}});undo.push(o?{t:'cfg',k:'procs',item:o}:{t:'cfg',k:'procs',rm:x.id})}
   if(Object.keys(I.G).some(k=>I.G[k]!==cfg.gaps[k])){ops.push({t:'cfg',k:'gaps',item:I.G});undo.push({t:'cfg',k:'gaps',item:{...cfg.gaps}})}
+  if(I.pn&&!eq(I.pn,cfg.plan)){ops.push({t:'cfg',k:'plan',item:I.pn});undo.push({t:'cfg',k:'plan',item:{...cfg.plan}})}
   for(const{id,d,old}of I.L){undo.push({t:'stay',sid:id,del:true});if(old){const{id:_,...b}=old,days={...b.days};for(const k in d.days||{})days[k]={...days[k],...d.days[k]};ops.push(put(id,{...b,...d,...(Object.keys(days).length?{days}:{})},true));undo.push(put(id,b,true))}else ops.push(put(id,d,true))}
   const a=I.L.filter(x=>!x.d.out).length,n=I.L.length;close();commit(...ops);location.hash=a?'beds':'log';toast(`${n} patient${n===1?'':'s'} imported, ${a} in ICU now.`,()=>commit(...undo))}
 
@@ -770,10 +822,10 @@ document.addEventListener('input',x=>{if(x.target.id==='oth-note'){clearTimeout(
 document.addEventListener('change',x=>{if(x.target.dataset&&'euop'in x.target.dataset){const e=euS();if(x.target.value)euOp(e,x.target.value);else e.op='';euDraw()}});
 
 /* ---------- pick up where you left off ---------- */
-let booted=false;const tabNow=()=>['euro','log','model'].includes(location.hash.slice(1))?location.hash.slice(1):'beds';
+let booted=false;const tabNow=()=>['plan','euro','log','model'].includes(location.hash.slice(1))?location.hash.slice(1):'beds';
 const uiState=()=>({tab:tabNow(),order,y:scrollY,find:$('find').value,form:form||parked,sheet,eu});
 function keep(){if(booted)disk.set('ui',uiState())}
-function route(){const h=tabNow();for(const v of['beds','euro','log','model'])$('v-'+v).hidden=v!==h;document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(ready&&M0){if(h==='euro'&&!parked&&!$('v-euro').querySelector('[data-euop]'))euDraw();if(h==='log')drawLog();if(h==='model')drawModel()}keep()}
+function route(){const h=tabNow();for(const v of['beds','plan','euro','log','model'])$('v-'+v).hidden=v!==h;document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(ready&&M0){if(h==='euro'&&!parked&&!$('v-euro').querySelector('[data-euop]'))euDraw();if(h==='log')drawLog();if(h==='model')drawModel();if(h==='plan')drawPlan()}keep()}
 const setOrder=o=>{order=o;$('by-bed').setAttribute('aria-pressed',o==='bed');$('by-out').setAttribute('aria-pressed',o==='out')};
 addEventListener('hashchange',()=>{route();scrollTo(0,Math.min(scrollY,document.querySelector('nav').offsetTop))});
 
@@ -794,6 +846,8 @@ document.addEventListener('click',async e=>{
     if(d.pick==='proc')autoOff();if(d.pick==='off')pickOff();
     chips();preview();keep();dlg.querySelector(`[data-pick="${d.pick}"][data-v="${CSS.escape(d.v)}"]`)?.focus({preventScroll:true});return}
   if(d.step){const k=d.step,p=cfg.procs.find(x=>x.id===form.proc),c=val(k)??(p?p[k]:k==='es'?2:90)??0,v=Math.max(k==='es'?.5:0,+(c+ +d.by).toFixed(2));form[k]=String(v);$('f-'+k).value=v;$('e-'+k).textContent='';keep();return preview()}
+  if(d.plan)return planDay(d.plan);if('planset'in d)return planSet();if('planok'in d)return planOk();if(d.pd){t.setAttribute('aria-pressed',t.getAttribute('aria-pressed')!=='true');return}
+  if('pn'in d){const n={};for(const k in cfg.plan.n)if(k>=today())n[k]=cfg.plan.n[k];if(d.pn==='')delete n[sheet.day];else n[sheet.day]=+d.pn;commit({t:'cfg',k:'plan',item:{n}});dlg.querySelector(`[data-pn="${d.pn}"]`)?.focus({preventScroll:true});return}
   if(d.proc)return editProc(d.proc);if(d.surg)return editSurg(d.surg);if(d.gap)return editGap(d.gap);if('pok'in d)return procOk(d.pok);
   if(d.gok){const v=+$('g-h').value.replace(',','.');if(!(v>=0&&v<=240)||$('g-h').value.trim()===''){$('g-err').textContent='Enter hours, 0 to 240.';return}close();return commit({t:'cfg',k:'gaps',item:{[d.gok]:v}})}
   if(d.prm){close();return commit({t:'cfg',k:'procs',rm:d.prm})}if(d.delsurg)return delSurg(d.delsurg);
@@ -813,7 +867,7 @@ let kt;const keepSoon=()=>{clearTimeout(kt);kt=setTimeout(keep,250)};
 dlg.addEventListener('input',e=>{const k=e.target.id;if(k==='i-text')return checkImport();if(k==='all-paste')return checkAll(e.target.value);if(form&&k.startsWith('f-')&&k!=='f-ns'){const n=k.slice(2);form[n]=e.target.value;if(n==='opText')typedOp();if(n==='proc'){form.baseSet=true;autoOff();chips()}if(n==='month'){form.inD=form.outD='';dayLists()}if(n==='inD'){form.outD='';dayLists()}
   for(const x of[n,n==='cpb'?'xc':'',/^in/.test(n)?'in':'',/^(in|out)/.test(n)?'out':''])if(x&&$('e-'+x))$('e-'+x).textContent='';preview();keepSoon()}});
 dlg.addEventListener('change',async e=>{if(e.target.id==='all-file'&&e.target.files[0]){const t=await e.target.files[0].text();if($('all-msg')){$('all-paste').value='';checkAll(t)}return}if(e.target.id==='i-file'&&e.target.files[0]){$('i-text').value=await e.target.files[0].text();checkImport()}});
-dlg.addEventListener('keydown',e=>{if(e.key!=='Enter'||e.target.tagName!=='INPUT')return;if(e.target.id==='f-ns')$('ns-ok').click();else if(e.target.id==='pair-in')$('pair-go').click();else if(['s-name','s-ini','g-h'].includes(e.target.id))dlg.querySelector('.foot .pri').click()});
+dlg.addEventListener('keydown',e=>{if(e.key!=='Enter'||e.target.tagName!=='INPUT')return;if(!e.isComposing&&['s-name','s-ini','g-h','p-lo','p-hi','p-beds'].includes(e.target.id))e.preventDefault(); /* or the same key press reopens the sheet */ if(e.target.id==='f-ns')$('ns-ok').click();else if(e.target.id==='pair-in')$('pair-go').click();else if(['s-name','s-ini','g-h','p-lo','p-hi','p-beds'].includes(e.target.id))dlg.querySelector('.foot .pri').click()});
 $('find').addEventListener('input',()=>{shown=40;drawLog();keepSoon()});addEventListener('scroll',keepSoon,{passive:true});
 addEventListener('pagehide',keep);addEventListener('online',()=>{retry=0;drawSync();flush()});addEventListener('offline',()=>drawSync());
 document.addEventListener('visibilitychange',()=>{if(document.hidden)keep();else if(ready){render();flush()}});
@@ -863,7 +917,7 @@ function pairSheet(){sheet=null;const n=queue.length,bad=queue.filter(o=>o.bad).
     ${disk.get('before')?'<div class="acts" style="margin-top:14px"><button id="pair-before">See patients only on this device</button></div>':''}
     <div class="acts" style="margin-top:18px"><button id="pair-stop">Stop syncing here</button><button id="pair-wipe">Delete the synced copy</button></div><p class="err" id="pair-err"></p>`)}
 function pairJoinSheet(){sheet=null;show('Enter your sync code',`<div class="f"><label for="pair-in">Code from your other device</label><input id="pair-in" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="60" placeholder="XXXXX-XXXXX-XXXXX-XXXXX-XXXXX"><p class="err" id="pair-err"></p></div><p class="mute">On the device that is already syncing, tap the status at the top to see the code.</p>`,'<div class="foot"><span></span><button class="pri" id="pair-go">Connect</button></div>')}
-const cfgOps=()=>{const d=normCfg(null),eq=(a,b)=>JSON.stringify(cProc(a))===JSON.stringify(cProc(b));return[...cfg.surgeons.map(item=>({t:'cfg',k:'surgeons',item})),...cfg.procs.filter(p=>!d.procs.some(q=>q.id===p.id&&eq(p,q))).map(item=>({t:'cfg',k:'procs',item})),...d.procs.filter(p=>!cfg.procs.some(q=>q.id===p.id)).map(p=>({t:'cfg',k:'procs',rm:p.id})),{t:'cfg',k:'gaps',item:{...cfg.gaps}}]};
+const cfgOps=()=>{const d=normCfg(null),eq=(a,b)=>JSON.stringify(cProc(a))===JSON.stringify(cProc(b));return[...cfg.surgeons.map(item=>({t:'cfg',k:'surgeons',item})),...cfg.procs.filter(p=>!d.procs.some(q=>q.id===p.id&&eq(p,q))).map(item=>({t:'cfg',k:'procs',item})),...d.procs.filter(p=>!cfg.procs.some(q=>q.id===p.id)).map(p=>({t:'cfg',k:'procs',rm:p.id})),{t:'cfg',k:'gaps',item:{...cfg.gaps}},{t:'cfg',k:'plan',item:{...cfg.plan}}]};
 function queueUp(ops){let i=0;const t0=Date.now()-1e5;for(const o of ops){o.n=t0+i++; // earlier than any change made afterwards
     o.key='q:'+o.n+Math.random().toString(36).slice(2,6);disk.set(o.key,o)}}
 async function pairNew(t){const er=$('pair-err');er.textContent='';t.disabled=true;t.textContent='Starting';try{const code=newCode(),S=await syncDb(code);await S.create();
@@ -885,13 +939,13 @@ async function pairWipe(t){if(!t.dataset.sure){t.dataset.sure=1;t.textContent='T
 /* ---------- start: show this device's copy at once, then catch up with the account ---------- */
 function loadMirror(){const m=disk.get('m');if(!m)return false;server=new Map(Array.isArray(m.stays)?m.stays:[]);cfgDoc=m.cfg;return true}
 function open(d){ready=true;update();if(booted)return;const u=d.ui||disk.get('ui')||{};setOrder(u.order==='out'?'out':'bed');$('find').value=u.find||'';
-  if(u.eu)eu={...euBlank(),...u.eu};if(!location.hash&&['euro','log','model'].includes(u.tab))history.replaceState(null,'','#'+u.tab);route();render();if(u.y)scrollTo(0,u.y);
+  if(u.eu)eu={...euBlank(),...u.eu};if(!location.hash&&['plan','euro','log','model'].includes(u.tab))history.replaceState(null,'','#'+u.tab);route();render();if(u.y)scrollTo(0,u.y);
   if(u.form&&(!u.form.id||get(u.form.id)))openForm({...blank(u.form.mode),...u.form,adding:false});else if(u.sheet?.kind==='daily'&&get(u.sheet.id))daily(u.sheet.id,u.sheet.day,u.sheet.round);else if(u.sheet?.kind==='detail'&&get(u.sheet.id)&&!get(u.sheet.id).out)detail(u.sheet.id);booted=true}
 async function start(d={}){
   const say=PWA&&disk.get('say');if(say){disk.del('say');if(!disk.get('before')||disk.get('beforeseen'))setTimeout(()=>toast(say),400)}if(PWA)$('synccard').hidden=false;
   const had=loadMirror();queue=disk.ops();route();drawSync();
   if(had||LOCAL||queue.length)open(d);else{drawHead();drawBoard()}
-  setInterval(()=>{if(!ready)return;if(Date.now()-fitAt>9e5)refit();if(!document.hidden&&!dlg.open){drawHead();drawBoard()}drawSync()},30000);
+  setInterval(()=>{if(!ready)return;if(Date.now()-fitAt>9e5)refit();if(!document.hidden&&!dlg.open){drawHead();drawBoard();if(!$('v-plan').hidden)drawPlan()}drawSync()},30000);
   if(LOCAL)return;
   const slow=setTimeout(()=>{if(!ready){open(d);toast('Cannot reach your saved data yet. Anything you add is kept on this device and sent later.')}},9000);
   db=SYNC?await syncDb(SYNC.code).then(x=>x.watch(syncState)).catch(()=>null):await(window.claude?.use?.('db')??Promise.resolve(null)).catch(()=>null);if(!db){if(!ready)open(d);return drawSync()}
@@ -904,6 +958,6 @@ const hot=window.claude?.hot;hot?.snapshot?.(()=>({ui:uiState()}));
 hot?.ready?hot.ready(start):start(hot?.data??{});
 }
 </script>
-<script>const PV='stepdown-30';{const v=document.getElementById('ver'),b=document.getElementById('newest');v.hidden=false;v.firstElementChild.textContent='Version '+PV.slice(9);b.onclick=async()=>{b.disabled=true;b.textContent='Checking';try{const r=await fetch('sw.js',{cache:'no-store'}),n=/stepdown-(\d+)/.exec(await r.text())?.[1];if(!r.ok||!n)throw 0;if(n===PV.slice(9)){b.textContent='You have the latest';return}  for(const k of(await caches.keys()).filter(k=>k.startsWith('stepdown')))await(await caches.open(k)).addAll(['./','index.html'].map(f=>new Request(f,{cache:'reload'})));location.reload()}catch{b.textContent='No signal, try again'}finally{b.disabled=false}}}if('serviceWorker'in navigator){const w=navigator.serviceWorker,had=!!w.controller;w.register('sw.js',{updateViaCache:'none'}).then(r=>{const u=()=>{if(!document.hidden)r.update().catch(()=>{})};u();document.addEventListener('visibilitychange',u)}).catch(()=>{});w.addEventListener('controllerchange',async()=>{if(!had||(await caches.keys()).includes(PV))return;const d=document.getElementById('dlg');d&&d.open?d.addEventListener('close',()=>location.reload(),{once:true}):location.reload()})}navigator.storage?.persist?.()</script>
+<script>const PV='stepdown-31';{const v=document.getElementById('ver'),b=document.getElementById('newest');v.hidden=false;v.firstElementChild.textContent='Version '+PV.slice(9);b.onclick=async()=>{b.disabled=true;b.textContent='Checking';try{const r=await fetch('sw.js',{cache:'no-store'}),n=/stepdown-(\d+)/.exec(await r.text())?.[1];if(!r.ok||!n)throw 0;if(n===PV.slice(9)){b.textContent='You have the latest';return}  for(const k of(await caches.keys()).filter(k=>k.startsWith('stepdown')))await(await caches.open(k)).addAll(['./','index.html'].map(f=>new Request(f,{cache:'reload'})));location.reload()}catch{b.textContent='No signal, try again'}finally{b.disabled=false}}}if('serviceWorker'in navigator){const w=navigator.serviceWorker,had=!!w.controller;w.register('sw.js',{updateViaCache:'none'}).then(r=>{const u=()=>{if(!document.hidden)r.update().catch(()=>{})};u();document.addEventListener('visibilitychange',u)}).catch(()=>{});w.addEventListener('controllerchange',async()=>{if(!had||(await caches.keys()).includes(PV))return;const d=document.getElementById('dlg');d&&d.open?d.addEventListener('close',()=>location.reload(),{once:true}):location.reload()})}navigator.storage?.persist?.()</script>
 </body>
 </html>
